@@ -8,7 +8,7 @@ Sitio estatico (HTML + CSS, sin servidor ni frameworks) con 4 paginas, en ingles
 
 ## Antes de publicarlo
 1. Reemplaza `contact@maylodevs.com` por tu correo real en los 4 archivos HTML (buscar y reemplazar).
-2. Lee la politica de privacidad: refleja la version 1.0 SIN anuncios ni compras. Antes de lanzar anuncios o Premium hay que actualizarla.
+2. Lee la politica de privacidad: ya describe los anuncios (AdMob) y la compra opcional que quita anuncios (los colores nunca se venden). Revisala una vez antes de publicar con anuncios.
 3. Cuando existan, cambia el boton "Proximamente" por los enlaces a la App Store y Google Play.
 4. Anade capturas de pantalla del juego en `akeme/index.html` cuando las tengas.
 
