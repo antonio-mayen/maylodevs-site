@@ -33,4 +33,4 @@ html.l-es .en{display:none!important}html.l-en .es{display:none!important}
 .totop:hover{color:#1a1030;filter:brightness(1.1)}
 .totop::before{content:"";display:inline-block;margin-right:8px;border:solid transparent;border-width:0 6px 8px;border-bottom-color:#1a1030}
 html.l-es .totop .en,html.l-en .totop .es{display:none!important}
-.gp-badge{display:inline-block;margin:8px 8px 0 0;vertical-align:middle;line-height:0}.gp-badge img{display:block;height:52px;width:auto}.gp-badge:hover{filter:brightness(1.1)}html.l-es .gp-badge .en,html.l-en .gp-badge .es{display:none!important}
+.gp-badge{display:inline-block;margin:8px 8px 0 0;vertical-align:middle;line-height:0}.card .gp-badge img,.gp-badge img{display:block;height:52px;width:auto;border:0;image-rendering:auto}.gp-badge:hover{filter:brightness(1.1)}html.l-es .gp-badge .en,html.l-en .gp-badge .es{display:none!important}
